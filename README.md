@@ -72,12 +72,7 @@ Our `dps-` collection is free and open source, built for the community, by the c
 
 | Script | Description |
 |--------|-------------|
-| [dps-gangwars](https://github.com/DaemonAlex/dps-gangwars) | Dynamic gang territory system |
-| [dps-airlines](https://github.com/DaemonAlex/dps-airlines) | Full airline job system |
-| [dps-transit](https://github.com/DaemonAlex/dps-transit) | Public transit system |
-| [dps-parking](https://github.com/DaemonAlex/dps-parking) | Vehicle parking system |
-| [dps-EVM](https://github.com/DaemonAlex/dps-EVM) | Enhanced vehicle menu |
-| [dps-lootpeds](https://github.com/DaemonAlex/dps-lootpeds) | Lootable NPC system |
+| [dps_enhanced](https://github.com/DPS-Enhanced) | Free. open-source role-play resources  |
 
 <br/>
 
